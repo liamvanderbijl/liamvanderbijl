@@ -1,4 +1,7 @@
-## Hi there 👋
+Hello! It's Liam :)
+
+## 😁 About Me
+I am **Liam van der Bijl**, a data analyst and music producer from Chicago, IL. I am working toward an **MS in Data Science Analytics** from **Bradley University**, where I also earned a **BS in Music Business**. I have deepened my knowledge in data cleaning, big data, and predictive analytics. 
 
 <!--
 **liamvanderbijl/liamvanderbijl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
